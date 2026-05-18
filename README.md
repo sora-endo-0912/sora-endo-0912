@@ -1,16 +1,37 @@
-## Hi there 👋
+## 遠藤 空 / SoraEndo
 
-<!--
-**sora-endo-0912/sora-endo-0912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+独学でコードを書きながら、個人事業主と、ある企業の執行役員 兼 情報システム部部長を兼任しています。
 
-Here are some ideas to get you started:
+### プロフィール
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ある企業の **執行役員 兼 情報システム部部長**
+- **個人事業主** として開発・技術支援
+- 学び方はとにかく独学。気になったら触ってみるタイプ
+
+### 守備範囲
+
+**開発**
+
+- Web フロントエンド: JavaScript / TypeScript / React / Vue
+- サーバー / API: Python / PHP / Node.js / Ruby
+- AI / ML / データ分析: LLM 活用、データパイプライン、分析
+- インフラ / クラウド: AWS / GCP / Docker
+
+**マネジメント**
+
+- PM / PdM の経験あり (仕様策定〜チーム運営〜KPI 設計)
+- 情シス領域全般 (社内 IT 統制、SaaS 整備、セキュリティ、ガバナンス)
+
+### いま興味があること
+
+- 業務効率化や情シスの仕組みづくり
+- LLM を絡めた小さなプロジェクト
+- 技術と経営をつなぐ実践的なナレッジ整理
+
+### リンク
+
+- X (Twitter): [@SoraEndo0912](https://x.com/SoraEndo0912)
+
+---
+
+お声がけは X の DM までどうぞ。
