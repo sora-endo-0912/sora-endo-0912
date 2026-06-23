@@ -30,6 +30,7 @@
 
 ### リンク
 
+- 技術ブログ: [AetherEchoes](https://aether-echoes.com) — エンジニアリング・AI・デザイン・プロダクト運営の実践メモ
 - X (Twitter): [@SoraEndo0912](https://x.com/SoraEndo0912)
 
 ---
